@@ -1,0 +1,43 @@
+# Docker 构建忽略文件
+
+# Git
+.git
+.gitignore
+
+# 构建输出
+dist/
+build/
+*.tar.gz
+*.zip
+
+# Node.js
+frontend/node_modules/
+frontend/.vite/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# 测试和文档
+*.md
+*.txt
+!requirements.txt
+
+# 其他
+*.log
+*.bak
